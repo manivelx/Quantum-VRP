@@ -86,12 +86,13 @@ class HybridQPSOGA:
         global_fitness = personal_best_fitness[best_index]
         history = [global_fitness]
 
+        customer_to_dimension = {
+            customer: index
+            for index, customer in enumerate(qpso.customer_indices)
+        }
+
         def encode(solution):
             position = np.zeros(qpso.dimension)
-            customer_to_dimension = {
-                customer: index
-                for index, customer in enumerate(qpso.customer_indices)
-            }
             for rank, customer in enumerate(solution):
                 position[customer_to_dimension[customer]] = (
                     rank + 0.5
@@ -151,7 +152,23 @@ class HybridQPSOGA:
                 for particle in particles
             ]
             population.insert(0, incumbent_solution.copy())
-            population.sort(key=ga.fitness)
+
+            # Tournament selection and sorting repeatedly ask for the same
+            # permutation scores. Cache each distinct chromosome for this
+            # generation; children are new keys and are evaluated on demand.
+            fitness_cache = {}
+
+            def cached_fitness(solution):
+                key = tuple(solution)
+                if key not in fitness_cache:
+                    fitness_cache[key] = ga.fitness(solution)
+                return fitness_cache[key]
+
+            def select_parent(pool):
+                tournament = random.sample(pool, min(3, len(pool)))
+                return min(tournament, key=cached_fitness)
+
+            population.sort(key=cached_fitness)
             population = population[:self.population_size]
             while len(population) < self.population_size:
                 candidate = population[0].copy()
@@ -160,8 +177,8 @@ class HybridQPSOGA:
 
             next_population = [population[0].copy()]
             while len(next_population) < self.population_size:
-                parent1 = ga.selection(population)
-                parent2 = ga.selection(population)
+                parent1 = select_parent(population)
+                parent2 = select_parent(population)
                 child = ga.crossover(parent1, parent2)
                 next_population.append(ga.mutate(child))
 
@@ -169,7 +186,7 @@ class HybridQPSOGA:
             for elite_index in range(min(3, len(next_population))):
                 elite_position = encode(next_population[elite_index])
                 refined_position = qpso._apply_two_opt(elite_position)
-                if qpso.fitness(refined_position) < ga.fitness(
+                if qpso.fitness(refined_position) < cached_fitness(
                     next_population[elite_index]
                 ):
                     next_population[elite_index] = decode_solution(
