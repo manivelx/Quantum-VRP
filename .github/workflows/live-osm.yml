@@ -1,0 +1,16 @@
+name: live OpenStreetMap integration
+
+on:
+  workflow_dispatch:
+
+jobs:
+  live-osm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements-app.txt
+      - run: python scripts/smoke_osm_integration.py
