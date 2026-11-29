@@ -1,6 +1,14 @@
 """Opt-in OpenStreetMap/Overpass integration smoke test for FluxRoute."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+# Running this file by path puts scripts/ on sys.path, not the repository root.
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
 from graph.osm_loader import load_city_graph
 
 
