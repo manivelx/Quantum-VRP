@@ -135,3 +135,18 @@ def test_load_instance_rejects_missing_depot(tmp_path):
     )
     with pytest.raises(ValueError, match="depot"):
         load_instance(str(path))
+
+
+def test_ga_crossover_preserves_permutation_with_linear_membership():
+    instance = make_instance(num_customers=12)
+    ga = GeneticAlgorithmVRP(**common(instance, population_size=8))
+    parent1 = list(range(1, 13))
+    parent2 = list(reversed(parent1))
+    child = ga.crossover(parent1, parent2)
+    assert sorted(child) == parent1
+
+
+def test_ga_mutation_handles_single_customer_solution():
+    instance = make_instance(num_customers=1, num_vehicles=1)
+    ga = GeneticAlgorithmVRP(**common(instance, population_size=4))
+    assert ga.mutate([1]) == [1]
