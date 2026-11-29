@@ -97,9 +97,7 @@ the place to connect a real feed.
 - `vrp/`: CVRP data structures and validators
 - `tests/`: pytest suite
 
-## Contributors
-
-Hackathon team project. Contributor names and roles to be added by the team.
+This is a team hackathon project. Individual credits are intentionally omitted until all teammates confirm the names and roles to publish.
 
 ## License
 
