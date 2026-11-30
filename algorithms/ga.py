@@ -131,18 +131,16 @@ class GeneticAlgorithmVRP:
 
     def crossover(self, parent1, parent2):
         size = len(parent1)
-        start, end = sorted(
-            random.sample(range(size), 2)
-        )
+        if size < 2:
+            return parent1.copy()
+        start, end = sorted(random.sample(range(size), 2))
 
         child = [None] * size
         child[start:end] = parent1[start:end]
 
-        remaining = [
-            customer
-            for customer in parent2
-            if customer not in child
-        ]
+        # A set avoids a repeated linear scan of the partially filled child.
+        selected = set(child)
+        remaining = [customer for customer in parent2 if customer not in selected]
 
         pointer = 0
         for i in range(size):
@@ -157,10 +155,8 @@ class GeneticAlgorithmVRP:
     # ========================================================
 
     def mutate(self, solution):
-        if random.random() < self.mutation_rate:
-            i, j = random.sample(
-                range(len(solution)), 2
-            )
+        if len(solution) >= 2 and random.random() < self.mutation_rate:
+            i, j = random.sample(range(len(solution)), 2)
             solution[i], solution[j] = (
                 solution[j], solution[i]
             )
