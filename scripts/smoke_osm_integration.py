@@ -13,7 +13,14 @@ from graph.osm_loader import load_city_graph
 
 
 def main() -> None:
-    graph = load_city_graph("Kothrud, Pune, Maharashtra, India")
+    # Use a known point and radius rather than a Nominatim place polygon.
+    # Some administrative geometries contain no routable nodes even when
+    # the surrounding road network is available.
+    graph = load_city_graph(
+        "Kothrud, Pune, Maharashtra, India",
+        center_point=(18.5074, 73.8077),
+        dist=1500,
+    )
     nodes = graph.number_of_nodes()
     edges = graph.number_of_edges()
     if nodes < 2 or edges < 1:
