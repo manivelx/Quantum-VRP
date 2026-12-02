@@ -1,14 +1,14 @@
 <h1 align="center">FluxRoute · Quantum-Inspired VRP</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=900&lines=PYTHON%20%20%C2%B7%20%20OPTIMIZATION%20%20%C2%B7%20%20STREAMLIT%20%20%C2%B7%20%20ROUTING" alt="python, optimization, streamlit, routing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=06B6D4&center=true&vCenter=true&width=900&lines=PYTHON%20%20%C2%B7%20%20QPSO%20%20%C2%B7%20%20GENETIC-ALGORITHM%20%20%C2%B7%20%20STREAMLIT" alt="PYTHON, QPSO, GENETIC-ALGORITHM, STREAMLIT" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PYTHON-171717?style=for-the-badge&labelColor=E53935" alt="python" />
-  <img src="https://img.shields.io/badge/OPTIMIZATION-171717?style=for-the-badge&labelColor=E53935" alt="optimization" />
-  <img src="https://img.shields.io/badge/STREAMLIT-171717?style=for-the-badge&labelColor=E53935" alt="streamlit" />
-  <img src="https://img.shields.io/badge/ROUTING-171717?style=for-the-badge&labelColor=E53935" alt="routing" />
+  <img src="https://img.shields.io/badge/PYTHON-171717?style=for-the-badge&labelColor=06B6D4" alt="PYTHON" />
+  <img src="https://img.shields.io/badge/QPSO-171717?style=for-the-badge&labelColor=06B6D4" alt="QPSO" />
+  <img src="https://img.shields.io/badge/GENETIC-ALGORITHM-171717?style=for-the-badge&labelColor=06B6D4" alt="GENETIC ALGORITHM" />
+  <img src="https://img.shields.io/badge/STREAMLIT-171717?style=for-the-badge&labelColor=06B6D4" alt="STREAMLIT" />
 </p>
 
 <p align="center">
