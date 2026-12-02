@@ -1,16 +1,23 @@
+<h1 align="center">FluxRoute · Quantum-Inspired VRP</h1>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101010,100:351010&height=170&section=header&text=FluxRoute%20%C2%B7%20Quantum-Inspired%20VRP&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=OPTIMIZATION%20%C2%B7%20ROUTING%20%C2%B7%20HACKATHON%20PROTOTYPE&descAlignY=70&descSize=14" alt="FluxRoute · Quantum-Inspired VRP — OPTIMIZATION · ROUTING · HACKATHON PROTOTYPE" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=900&lines=PYTHON%20%20%C2%B7%20%20OPTIMIZATION%20%20%C2%B7%20%20STREAMLIT%20%20%C2%B7%20%20ROUTING" alt="python, optimization, streamlit, routing" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/BUILT%20BY-MANIVELX-E53935?style=for-the-badge&labelColor=171717" alt="Built by manivelx" />
-  <a href="https://github.com/manivelx"><img src="https://img.shields.io/badge/GITHUB-%40manivelx-ffffff?style=for-the-badge&logo=github&logoColor=white&labelColor=171717" alt="GitHub profile" /></a>
-  <a href="https://manivelx.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-E53935?style=for-the-badge&labelColor=171717" alt="Portfolio" /></a>
+  <img src="https://img.shields.io/badge/PYTHON-171717?style=for-the-badge&labelColor=E53935" alt="python" />
+  <img src="https://img.shields.io/badge/OPTIMIZATION-171717?style=for-the-badge&labelColor=E53935" alt="optimization" />
+  <img src="https://img.shields.io/badge/STREAMLIT-171717?style=for-the-badge&labelColor=E53935" alt="streamlit" />
+  <img src="https://img.shields.io/badge/ROUTING-171717?style=for-the-badge&labelColor=E53935" alt="routing" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/manivelx">GITHUB</a> · <a href="https://manivelx.github.io">PORTFOLIO</a>
 </p>
 
 ---
 
-A Smart India Hackathon 2026 prototype (problem statement SIH26137) for
+Smart India Hackathon 2026 prototype (problem statement SIH26137) for
 capacitated vehicle routing (CVRP), built by a team. It compares four
 optimizers on the same problem and includes a Streamlit map app that adds
 traffic scenarios on top of an OpenStreetMap road graph.
