@@ -1,12 +1,13 @@
 <p align="center">
-  <img src="./readme-banner.svg" alt="FluxRoute · Quantum-Inspired VRP — CAPACITATED ROUTING · METAHEURISTICS · TRAFFIC SCENARIOS" width="100%" />
+  <img src="./readme-banner.svg" alt="FluxRoute · Quantum-Inspired VRP — CAPACITATED VEHICLE ROUTING · QPSO / GA · TRAFFIC SCENARIOS" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-171717?style=for-the-badge&labelColor=06B6D4" alt="Python" />
-  <img src="https://img.shields.io/badge/QPSO-171717?style=for-the-badge&labelColor=06B6D4" alt="QPSO" />
-  <img src="https://img.shields.io/badge/Genetic_Algorithm-171717?style=for-the-badge&labelColor=06B6D4" alt="Genetic Algorithm" />
-  <img src="https://img.shields.io/badge/Streamlit-171717?style=for-the-badge&labelColor=06B6D4" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Capacitated_VRP-5B6CFF?style=for-the-badge&labelColor=171717" alt="Capacitated VRP" />
+  <img src="https://img.shields.io/badge/Quantum-behaved_PSO-26C6DA?style=for-the-badge&labelColor=171717" alt="Quantum-behaved PSO" />
+  <img src="https://img.shields.io/badge/Hybrid_QPSO_%2B_GA-F6C453?style=for-the-badge&labelColor=171717" alt="Hybrid QPSO + GA" />
+  <img src="https://img.shields.io/badge/2-opt_Local_Search-A78BFA?style=for-the-badge&labelColor=171717" alt="2-opt Local Search" />
+  <img src="https://img.shields.io/badge/OSM_Road_Graph-34D399?style=for-the-badge&labelColor=171717" alt="OSM Road Graph" />
 </p>
 
 <p align="center">
