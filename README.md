@@ -24,7 +24,6 @@ and the offline benchmark are tested. The Streamlit app needs a network
 connection to download map data and has not been re-tested in this cleanup.
 
 <h2 align="center">• what is and is not original •</h2>
-<hr />
 
 The optimizers are standard published algorithms applied to CVRP. They are
 not new algorithms.
@@ -46,7 +45,6 @@ adaptive beta decay, stagnation restarts, a hybrid QPSO + GA loop,
 scenario-based traffic weights, and a shared benchmark.
 
 <h2 align="center">• quick start (no map download, runs in seconds) •</h2>
-<hr />
 
 ```bash
 pip install -r requirements-dev.txt
@@ -80,7 +78,6 @@ Read this carefully:
   better than PSO or GA in general.
 
 <h2 align="center">• why it was slow, and what changed •</h2>
-<hr />
 
 - 2-opt re-summed the full route for every candidate move. It now scores each
   move from the four edges it changes. Results are identical, and the
@@ -94,7 +91,6 @@ Read this carefully:
   lists and could be vectorized.
 
 <h2 align="center">• map app (needs network) •</h2>
-<hr />
 
 ```bash
 pip install -r requirements-app.txt
@@ -107,7 +103,6 @@ does not reroute a vehicle mid-delivery. `traffic/traffic_simulator.py` is
 the place to connect a real feed.
 
 <h2 align="center">• layout •</h2>
-<hr />
 
 - `algorithms/`: QPSO, hybrid QPSO + GA, PSO, GA
 - `benchmarks/offline.py`: fast offline benchmark; the other files here use the road graph
@@ -119,6 +114,5 @@ the place to connect a real feed.
 This is a team hackathon project. Individual credits are intentionally omitted until all teammates confirm the names and roles to publish.
 
 <h2 align="center">• license •</h2>
-<hr />
 
 MIT, see `LICENSE`. Confirm all contributors agree before publishing.
