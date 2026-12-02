@@ -1,4 +1,14 @@
-# FluxRoute: quantum-inspired vehicle routing prototype
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101010,100:351010&height=170&section=header&text=FluxRoute%20%C2%B7%20Quantum-Inspired%20VRP&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=OPTIMIZATION%20%C2%B7%20ROUTING%20%C2%B7%20HACKATHON%20PROTOTYPE&descAlignY=70&descSize=14" alt="FluxRoute · Quantum-Inspired VRP — OPTIMIZATION · ROUTING · HACKATHON PROTOTYPE" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/BUILT%20BY-MANIVELX-E53935?style=for-the-badge&labelColor=171717" alt="Built by manivelx" />
+  <a href="https://github.com/manivelx"><img src="https://img.shields.io/badge/GITHUB-%40manivelx-ffffff?style=for-the-badge&logo=github&logoColor=white&labelColor=171717" alt="GitHub profile" /></a>
+  <a href="https://manivelx.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-E53935?style=for-the-badge&labelColor=171717" alt="Portfolio" /></a>
+</p>
+
+---
 
 A Smart India Hackathon 2026 prototype (problem statement SIH26137) for
 capacitated vehicle routing (CVRP), built by a team. It compares four
