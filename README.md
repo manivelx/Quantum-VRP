@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./logo.svg" width="96" height="96" alt="RouteWeave connected route network" />
+  <img src="./logo.svg" width="100%" alt="RouteWeave project banner" />
 </p>
 <h1 align="center">RouteWeave</h1>
 <p align="center"><strong>Finding efficient routes across a constrained fleet.</strong></p>
