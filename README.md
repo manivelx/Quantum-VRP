@@ -1,14 +1,14 @@
-<p align="left"><img src="./logo.svg" width="48" alt="FluxRoute symbol" /></p>
-<h1>FluxRoute</h1>
-<p><strong>Optimising routes under real constraints.</strong></p>
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&labelColor=171717" alt="Python" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&labelColor=171717" alt="Streamlit" />
-<img src="https://img.shields.io/badge/CVRP-2563EB?style=flat-square&labelColor=171717" alt="CVRP" />
-<img src="https://img.shields.io/badge/QPSO-8B5CF6?style=flat-square&labelColor=171717" alt="QPSO" />
+<p align="center"><img src="./logo.svg" width="64" alt="RouteWeave route-network mark" /></p>
+<h1 align="center">RouteWeave</h1>
+<p align="center"><strong>Finding efficient routes across a constrained fleet.</strong></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white&labelColor=20232a" alt="Python" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white&labelColor=20232a" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/CVRP-3977C3?style=flat&labelColor=20232a" alt="Capacitated Vehicle Routing Problem" />
+  <img src="https://img.shields.io/badge/QPSO-8B75D7?style=flat&labelColor=20232a" alt="Quantum-behaved particle swarm optimisation" />
 </p>
 
-FluxRoute is a team Smart India Hackathon 2026 prototype for the Capacitated Vehicle Routing Problem. It compares QPSO, hybrid QPSO + GA, PSO and GA, with offline benchmarks and a Streamlit road-map application.
+RouteWeave is a team Smart India Hackathon 2026 prototype for the Capacitated Vehicle Routing Problem. It compares QPSO, hybrid QPSO + GA, PSO and GA, with offline benchmarks and a Streamlit road-map application.
 ## Optimisation methods
 
 | Method | Role |
