@@ -2,30 +2,29 @@
   <img src="./readme-banner.svg" alt="FluxRoute · Quantum-Inspired VRP — CAPACITATED VEHICLE ROUTING · QPSO / GA · TRAFFIC SCENARIOS" width="100%" />
 </p>
 
+<p align="center"><strong>Smart India Hackathon 2026 prototype (problem statement SIH26137) for
+capacitated vehicle routing (CVRP), built by a team. It compares four
+optimizers on the same problem and includes a Streamlit map app that adds
+traffic scenarios on top of an OpenStreetMap road graph.</strong></p>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Capacitated_VRP-5B6CFF?style=for-the-badge&labelColor=171717" alt="Capacitated VRP" />
-  <img src="https://img.shields.io/badge/Quantum-behaved_PSO-26C6DA?style=for-the-badge&labelColor=171717" alt="Quantum-behaved PSO" />
-  <img src="https://img.shields.io/badge/Hybrid_QPSO_%2B_GA-F6C453?style=for-the-badge&labelColor=171717" alt="Hybrid QPSO + GA" />
-  <img src="https://img.shields.io/badge/2-opt_Local_Search-A78BFA?style=for-the-badge&labelColor=171717" alt="2-opt Local Search" />
-  <img src="https://img.shields.io/badge/OSM_Road_Graph-34D399?style=for-the-badge&labelColor=171717" alt="OSM Road Graph" />
+  <img src="https://img.shields.io/badge/DOMAIN-CAPACITATED_VRP-5B6CFF?style=for-the-badge&labelColor=171717" alt="DOMAIN: CAPACITATED VRP" />
+  <img src="https://img.shields.io/badge/OPTIMISERS-QPSO___GA___2-OPT-26C6DA?style=for-the-badge&labelColor=171717" alt="OPTIMISERS: QPSO · GA · 2-OPT" />
+  <img src="https://img.shields.io/badge/PROJECT-HACKATHON_PROTOTYPE-F6C453?style=for-the-badge&labelColor=171717" alt="PROJECT: HACKATHON PROTOTYPE" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/manivelx">GITHUB</a> · <a href="https://manivelx.github.io">PORTFOLIO</a>
+  <a href="https://github.com/manivelx/Quantum-VRP"><img src="https://img.shields.io/badge/GITHUB-SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repository" /></a> &nbsp; <a href="https://manivelx.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-MANIVELX.GITHUB.IO-EC4899?style=for-the-badge" alt="Portfolio website" /></a> &nbsp; <a href="https://www.linkedin.com/in/mr-manivel-r/"><img src="https://img.shields.io/badge/LINKEDIN-PROFILE-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
 </p>
 
 ---
-
-Smart India Hackathon 2026 prototype (problem statement SIH26137) for
-capacitated vehicle routing (CVRP), built by a team. It compares four
-optimizers on the same problem and includes a Streamlit map app that adds
-traffic scenarios on top of an OpenStreetMap road graph.
 
 **Status:** hackathon prototype, cleaned up after the event. The optimizers
 and the offline benchmark are tested. The Streamlit app needs a network
 connection to download map data and has not been re-tested in this cleanup.
 
-## What is and is not original
+<h2 align="center">• what is and is not original •</h2>
+<hr />
 
 The optimizers are standard published algorithms applied to CVRP. They are
 not new algorithms.
@@ -46,7 +45,8 @@ What this repository adds: a CVRP decoder, nearest-neighbor seeding,
 adaptive beta decay, stagnation restarts, a hybrid QPSO + GA loop,
 scenario-based traffic weights, and a shared benchmark.
 
-## Quick start (no map download, runs in seconds)
+<h2 align="center">• quick start (no map download, runs in seconds) •</h2>
+<hr />
 
 ```bash
 pip install -r requirements-dev.txt
@@ -79,7 +79,8 @@ Read this carefully:
 - This is one small instance with five seeds. It does not show that QPSO is
   better than PSO or GA in general.
 
-## Why it was slow, and what changed
+<h2 align="center">• why it was slow, and what changed •</h2>
+<hr />
 
 - 2-opt re-summed the full route for every candidate move. It now scores each
   move from the four edges it changes. Results are identical, and the
@@ -92,7 +93,8 @@ Read this carefully:
 - The hybrid is still the slowest optimizer. Its GA step uses plain Python
   lists and could be vectorized.
 
-## Map app (needs network)
+<h2 align="center">• map app (needs network) •</h2>
+<hr />
 
 ```bash
 pip install -r requirements-app.txt
@@ -104,7 +106,8 @@ hour, weather and congestion level. It does not use a live traffic feed and
 does not reroute a vehicle mid-delivery. `traffic/traffic_simulator.py` is
 the place to connect a real feed.
 
-## Layout
+<h2 align="center">• layout •</h2>
+<hr />
 
 - `algorithms/`: QPSO, hybrid QPSO + GA, PSO, GA
 - `benchmarks/offline.py`: fast offline benchmark; the other files here use the road graph
@@ -115,6 +118,7 @@ the place to connect a real feed.
 
 This is a team hackathon project. Individual credits are intentionally omitted until all teammates confirm the names and roles to publish.
 
-## License
+<h2 align="center">• license •</h2>
+<hr />
 
 MIT, see `LICENSE`. Confirm all contributors agree before publishing.
