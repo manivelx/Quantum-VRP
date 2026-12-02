@@ -1,11 +1,13 @@
-<p align="center"><img src="./logo.svg" width="64" alt="RouteWeave route-network mark" /></p>
+<p align="center">
+  <img src="./logo.svg" width="72" height="72" alt="RouteWeave connected route network" />
+</p>
 <h1 align="center">RouteWeave</h1>
 <p align="center"><strong>Finding efficient routes across a constrained fleet.</strong></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white&labelColor=20232a" alt="Python" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white&labelColor=20232a" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/CVRP-3977C3?style=flat&labelColor=20232a" alt="Capacitated Vehicle Routing Problem" />
-  <img src="https://img.shields.io/badge/QPSO-8B75D7?style=flat&labelColor=20232a" alt="Quantum-behaved particle swarm optimisation" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&labelColor=20232a&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&labelColor=20232a&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Capacitated_VRP-3977C3?style=flat-square&labelColor=20232a" alt="Capacitated VRP" />
+  <img src="https://img.shields.io/badge/QPSO-8B75D7?style=flat-square&labelColor=20232a" alt="QPSO" />
 </p>
 
 RouteWeave is a team Smart India Hackathon 2026 prototype for the Capacitated Vehicle Routing Problem. It compares QPSO, hybrid QPSO + GA, PSO and GA, with offline benchmarks and a Streamlit road-map application.
